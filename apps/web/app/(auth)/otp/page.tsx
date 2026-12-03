@@ -385,7 +385,7 @@ export default function OTPVerifyPage() {
               </div>
               <p style={{ color: "#9ca3af", fontSize: "13px", fontWeight: 500, lineHeight: "1.75" }}>
                 {verified
-                  ? "Your email is confirmed. Next — set a strong password to protect your account."
+                  ? "Your email is confirmed. Next - set a strong password to protect your account."
                   : "Check your inbox for a 6-digit code. It expires in 10 minutes. Check spam if you don't see it."}
               </p>
 

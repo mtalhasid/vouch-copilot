@@ -28,10 +28,10 @@ const TICKER_ITEMS = [
 ];
 
 const FEATURES = [
-  { icon: <MessageSquare size={24} color="#dc2626" />, title: "Conversational Chat", desc: "Ask anything about the article — summaries, context, follow-ups." },
+  { icon: <MessageSquare size={24} color="#dc2626" />, title: "Conversational Chat", desc: "Ask anything about the article - summaries, context, follow-ups." },
   { icon: <Shield size={24} color="#dc2626" />, title: "Fact Verification", desc: "Claims scanned live against the web. Verified, contradicted, or flagged." },
   { icon: <MousePointer size={24} color="#dc2626" />, title: "Vouch This", desc: "Select any text, right-click, verify that exact claim instantly." },
-  { icon: <Eye size={24} color="#dc2626" />, title: "Bias Detection", desc: "Loaded language, spin, and opinion-as-fact — all surfaced." },
+  { icon: <Eye size={24} color="#dc2626" />, title: "Bias Detection", desc: "Loaded language, spin, and opinion-as-fact - all surfaced." },
   { icon: <PenTool size={24} color="#dc2626" />, title: "Live Highlights", desc: "Click a flagged claim in the sidebar to jump to it on the page." },
   { icon: <Clock size={24} color="#dc2626" />, title: "Chat History", desc: "Sessions saved per article for 72 hours. Resume anytime." },
   { icon: <Zap size={24} color="#dc2626" />, title: "Auto Extraction", desc: "Strips ads, popups, clutter. Only the words that matter." },
@@ -39,13 +39,12 @@ const FEATURES = [
 ];
 
 const IMAGES = [
-  { src: "/chat-interface.png", label: "Chat Interface" },
-  { src: "/verify-1.png", label: "Fact Verification" },
-  { src: "/bias-1.png", label: "Bias Analysis" },
-  { src: "/vouch-that.png", label: "Vouch This" },
-  { src: "/verify-2.png", label: "Live Highlights" },
-  { src: "/history.png", label: "Chat History" },
-  { src: "/bias-2.png", label: "Page Extraction" },
+  { src: "/demo-verify.png", label: "Fact Verification" },
+  { src: "/demo-bias.png", label: "Bias Analysis" },
+  { src: "/demo-vouch-menu.png", label: "Vouch This: Select a Claim" },
+  { src: "/demo-vouch-result.png", label: "Vouch This: Claim Result" },
+  { src: "/demo-chat.png", label: "Article Chat" },
+  { src: "/demo-history.png", label: "Chat History" },
 ];
 
 export default function HomePage() {
@@ -165,7 +164,7 @@ export default function HomePage() {
               transition={{ duration: 0.65, delay: 0.2 }}
               style={{ fontWeight: 400, fontSize: "clamp(15px, 1.2vw, 18px)", lineHeight: 1.6, color: "#4b5563", maxWidth: "480px", marginBottom: "36px" }}
             >
-              Vouch lives in your browser sidebar — verifying claims, detecting bias, summarising articles, and answering
+              Vouch lives in your browser sidebar - verifying claims, detecting bias, summarising articles, and answering
               any question about what you're reading. In real time.
             </motion.p>
 
@@ -179,7 +178,7 @@ export default function HomePage() {
                 background: "#dc2626", color: "#fff", borderRadius: "11px", padding: "16px 32px", fontSize: "16px",
                 fontWeight: 800, display: "inline-flex", alignItems: "center", gap: "7px", transition: "all .2s ease"
               }} className="cta-primary-lg">
-                <Chrome size={20} /> Add to Chrome — Free
+                <Chrome size={20} /> Add to Chrome - Free
               </a>
               <a href="#features" style={{
                 background: "transparent", color: "#4b5563", fontWeight: 500, border: "1px solid #d1d5db",
@@ -478,7 +477,7 @@ export default function HomePage() {
               background: "#dc2626", color: "#fff", padding: "18px 40px", borderRadius: "12px",
               fontWeight: 800, display: "inline-flex", alignItems: "center", gap: "7px", transition: "all .2s ease"
             }} className="cta-primary-xl">
-              <Chrome size={20} /> Add to Chrome — It's Free
+              <Chrome size={20} /> Add to Chrome - It's Free
             </a>
           </motion.div>
 

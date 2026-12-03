@@ -155,7 +155,7 @@ export default function VouchLogin() {
         .vl-chrome:hover{border-color:#dc2626!important;color:#dc2626!important}
       `}</style>
 
-      {/* ═══ LEFT — RED BRAND PANEL ═══ */}
+      {/* ═══ LEFT - RED BRAND PANEL ═══ */}
       <div className="login-brand-panel" style={{
         width:"50%", display:"flex", flexDirection:"column",
         background:"#dc2626", position:"relative", overflow:"hidden"
@@ -239,7 +239,7 @@ export default function VouchLogin() {
           </h1>
 
           <p style={{ color:"rgba(255,255,255,0.75)", fontWeight:500, fontSize:"14.5px", lineHeight:"1.75", maxWidth:"340px", marginBottom:"30px" }}>
-            Vouch lives in your browser sidebar — verifying claims, detecting bias, and answering any question about what you're reading. In real time.
+            Vouch lives in your browser sidebar - verifying claims, detecting bias, and answering any question about what you're reading. In real time.
           </p>
 
           {/* Features */}
@@ -297,7 +297,7 @@ export default function VouchLogin() {
         </div>
       </div>
 
-      {/* ═══ RIGHT — FORM PANEL ═══ */}
+      {/* ═══ RIGHT - FORM PANEL ═══ */}
       <div className="login-form-panel" style={{
         flex:1, display:"flex", alignItems:"center", justifyContent:"center",
         padding:"40px 32px", background:"#ffffff", position:"relative"

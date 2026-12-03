@@ -1,5 +1,5 @@
 /**
- * Shared highlight utility — sends HIGHLIGHT_REQUEST to service worker.
+ * Shared highlight utility - sends HIGHLIGHT_REQUEST to service worker.
  * Used by BiasPanel, ClaimCard, and any component that needs page highlighting.
  */
 export async function highlightOnPage(text: string): Promise<void> {

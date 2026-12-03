@@ -267,7 +267,7 @@ export default function DashboardPage() {
       {/* ════ CONTENT ════ */}
       <div className="dashboard-content" style={{ maxWidth: "1600px", margin: "0 auto", padding: "28px 28px 64px" }}>
 
-        {/* Welcome — no card, just text */}
+        {/* Welcome - no card, just text */}
         <div className="vd-a1" style={{ marginBottom: "26px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "7px", marginBottom: "7px" }}>
             <Sparkles size={13} color="#dc2626" />
@@ -277,7 +277,7 @@ export default function DashboardPage() {
             Welcome back, <span style={{ color: "#dc2626" }}>{user?.name?.split(" ")[0] || "User"}.</span>
           </h1>
           <p style={{ color: "#9ca3af", fontSize: "14px", fontWeight: 500, margin: "7px 0 0" }}>
-            Your reading intelligence layer — live and ready.
+            Your reading intelligence layer - live and ready.
           </p>
         </div>
 
@@ -290,7 +290,7 @@ export default function DashboardPage() {
           marginBottom: "16px",
         }}>
 
-          {/* RED ANALYSIS PANEL — col1, rows 1+2 */}
+          {/* RED ANALYSIS PANEL - col1, rows 1+2 */}
           <div className="vd-a2 dashboard-bento-red" style={{
             gridColumn: "1", gridRow: "1 / 3",
             background: "#dc2626", borderRadius: "20px",
@@ -312,7 +312,7 @@ export default function DashboardPage() {
                 <span style={{ color: "rgba(255,255,255,.35)", fontStyle: "italic" }}>like a journalist.</span>
               </h2>
               <p style={{ color: "rgba(255,255,255,.65)", fontSize: "13px", fontWeight: 500, lineHeight: "1.72", margin: "0 0 28px", maxWidth: "300px" }}>
-                Paste any article URL — Vouch fact-checks claims, surfaces bias, and lets you chat with the content in real time.
+                Paste any article URL - Vouch fact-checks claims, surfaces bias, and lets you chat with the content in real time.
               </p>
 
               <div style={{ marginBottom: "10px" }}>
@@ -353,7 +353,7 @@ export default function DashboardPage() {
             </div>
           </div>
 
-          {/* LINK EXTENSION — col2, row1 */}
+          {/* LINK EXTENSION - col2, row1 */}
           <div className="vd-a3" style={{ gridColumn: "2", gridRow: "1", background: "#fff", borderRadius: "20px", border: "1px solid #f0f0ef", padding: "24px", display: "flex", flexDirection: "column", boxShadow: "0 1px 6px rgba(0,0,0,.04)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "11px", marginBottom: "14px" }}>
               <div style={{ width: "36px", height: "36px", borderRadius: "10px", background: "#fef2f2", border: "1px solid #fecaca", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -401,7 +401,7 @@ export default function DashboardPage() {
             </button>
           </div>
 
-          {/* STAT CELLS — col3, row1 */}
+          {/* STAT CELLS - col3, row1 */}
           <div className="vd-a3" style={{ gridColumn: "3", gridRow: "1", display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               { lbl: "This Week", val: `${totalRuns}`, sub: "analyses",    bg: "#ffffff", brd: "#f0f0ef", vc: "#111827", sc: "#9ca3af", dot: false },
@@ -419,7 +419,7 @@ export default function DashboardPage() {
             ))}
           </div>
 
-          {/* ACTIVITY CHART — col2+3, row2 */}
+          {/* ACTIVITY CHART - col2+3, row2 */}
           <div className="vd-a4" style={{ gridColumn: "2 / 4", gridRow: "2", background: "#fff", borderRadius: "20px", border: "1px solid #f0f0ef", padding: "22px 22px 14px", boxShadow: "0 1px 6px rgba(0,0,0,.04)" }}>
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "14px" }}>
               <div>
@@ -454,7 +454,7 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        {/* HISTORY — full width */}
+        {/* HISTORY - full width */}
         <div className="vd-a5" style={{ background: "#fff", borderRadius: "20px", border: "1px solid #f0f0ef", overflow: "hidden", boxShadow: "0 1px 6px rgba(0,0,0,.04)" }}>
           <div style={{ padding: "18px 26px", borderBottom: "1px solid #f9f9f8", display: "flex", alignItems: "center", gap: "10px" }}>
             <History size={14} color="#dc2626" />

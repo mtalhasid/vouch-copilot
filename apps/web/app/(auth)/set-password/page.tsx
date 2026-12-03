@@ -154,7 +154,7 @@ export default function SetPasswordPage() {
                     </p>
                     <div className="flex flex-col gap-3">
                       <a href="#" className="w-full bg-vouch-red text-white font-extrabold rounded-xl py-3.5 flex items-center justify-center gap-2 hover:bg-vouch-darkRed hover:-translate-y-0.5 hover:shadow-xl transition-all">
-                        <Chrome size={15} /> Install Chrome Extension — Free
+                        <Chrome size={15} /> Install Chrome Extension - Free
                       </a>
                       <Link href="/dashboard" className="text-gray-500 font-bold text-sm hover:text-vouch-red transition-colors">
                         Go to Dashboard
@@ -170,7 +170,7 @@ export default function SetPasswordPage() {
                     <div className="mb-7">
                       <div className="flex items-center gap-1.5 mb-2.5">
                         <Sparkles size={12} className="text-vouch-red" />
-                        <span className="text-vouch-red text-[11px] font-bold tracking-widest uppercase">Step 3 of 3 — Final step</span>
+                        <span className="text-vouch-red text-[11px] font-bold tracking-widest uppercase">Step 3 of 3 - Final step</span>
                       </div>
                       <h2 className="text-gray-900 font-extrabold text-3xl tracking-tight leading-[1.1] mb-2">
                         Secure your<br />account.

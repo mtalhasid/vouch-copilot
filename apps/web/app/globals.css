@@ -82,7 +82,7 @@ html {
   animation-play-state: paused;
 }
 
-/* Mobile layout overrides — desktop (1024px+) keeps inline styles */
+/* Mobile layout overrides - desktop (1024px+) keeps inline styles */
 @media (max-width: 1023px) {
   .auth-left-strip {
     display: none !important;

@@ -47,6 +47,42 @@ Vouch changes this completely. It works natively inside your browser. The AI aut
 - Public shareable links for easy sharing of analysis results
 - Demo login for instant testing with pre-loaded examples
 
+### Screenshots
+
+> Screenshots show a science article as demo content. AI-generated analysis is illustrative, may be inaccurate, and is not an endorsement or a substitute for independent verification.
+
+#### Vouch This
+
+Select a claim on a webpage, right-click, and choose **Vouch this** to verify that specific text in the sidebar.
+
+![Right-click a selected claim and choose Vouch this](./apps/web/public/demo-vouch-menu.png)
+
+Review the claim's verdict, explanation, and supporting sources.
+
+![Selected claim verification result in the Vouch sidebar](./apps/web/public/demo-vouch-result.png)
+
+#### Claim Verification
+
+Scan an article to extract its factual claims, then review each claim's verdict and supporting explanation in the sidebar.
+
+![Article scan showing extracted claims and their verification results](./apps/web/public/demo-verify.png)
+
+#### Bias Analysis
+
+Review the article's bias score, dominant tone, and language flagged by the analysis.
+
+![Article bias analysis with flagged language](./apps/web/public/demo-bias.png)
+
+#### Chat and History
+
+Ask questions about the current article and get context-aware answers in the browser sidebar.
+
+![Question and answer about the current article in the Vouch sidebar](./apps/web/public/demo-chat.png)
+
+Return to previous article analyses and conversations from the History tab.
+
+![Previously analyzed article and its saved chat history](./apps/web/public/demo-history.png)
+
 ### Key Performance Metrics
 - 5+ live web sources cited per verified claim via Google Search grounding
 - Bias quantified as a numeric score (0-100) with sentence-level manipulation detection
